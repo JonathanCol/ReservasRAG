@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Secrets — usar variables de entorno o user-secrets en lugar de appsettings
+appsettings.Development.json

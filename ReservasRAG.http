@@ -1,0 +1,6 @@
+@ReservasRAG_HostAddress = http://localhost:5024
+
+GET {{ReservasRAG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
